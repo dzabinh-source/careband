@@ -1,0 +1,19 @@
+CAREBAND V6 – Interactive Website
+
+Chạy thử:
+1. Giải nén ZIP.
+2. Mở index.html bằng Chrome/Edge.
+
+Cấu trúc:
+- index.html: nội dung và bố cục
+- style.css: giao diện, gradient, hiệu ứng, responsive
+- script.js: tương tác, scroll reveal, lightbox, thanh tiến trình
+- assets/: ảnh sản phẩm và ảnh dashboard
+
+Đưa lên Vercel:
+1. Kết nối tài khoản Vercel.
+2. Tạo project mới và import thư mục này từ GitHub, hoặc dùng Vercel CLI.
+3. Framework Preset: Other; Build Command để trống; Output Directory: ./
+4. Deploy để nhận URL HTTPS công khai.
+
+Lưu ý: Website chỉ giới thiệu ý tưởng/nguyên mẫu; các chỉ số demo không phải dữ liệu y tế đã xác thực.
